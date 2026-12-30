@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Z2A3WD6P8A.uk.co.BLCConsulting.MakeItWorse"],
+        "components": [{ "/": "/make-it-worse/play/" }, { "/": "/play/" }]
+      }
+    ]
+  }
+}
