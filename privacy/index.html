@@ -26,22 +26,30 @@ main { padding-bottom: 60px; }
 <body>
 <header><div><img src="icon.png" alt=""><h1>Make It Worse: privacy policy</h1></div></header>
 <main>
-<p>Make It Worse is an iPhone game made by William Cavanagh. There's no account to make and we don't run a server, so nearly everything the game knows about you stays on your phone. The main exception is the ads, which come from Google.</p>
-<p>Last updated 30 December 2026</p>
+<p>Make It Worse is an iPhone game made by William Cavanagh. You can play without entering an email or password. Online battles use Supabase to deliver turns. Ads come from Google.</p>
+<p>Last updated 31 December 2026</p>
 <p>This policy covers version 1.0 from build 24 onwards. On TestFlight the game uses test ads. Build 23 only requests non-personalised ads for players aged 16 and over. Some earlier test builds may contact Google for consent and test ads before asking your age.</p>
 
 <h2>What stays on your phone</h2>
-<p>The game keeps your name, your scores, gameplay statistics, achievements, what you've unlocked, the battles you're in the middle of, and the names and results of friends you've played. We can't see any of it.</p>
+<p>The game keeps your name, your scores, gameplay statistics, achievements, what you've unlocked, the battles you're in the middle of, and the names and results of friends you've played. Online battles also send some of this information to our battle service, as described below.</p>
 <p>Deleting the game removes most local data. The game also saves daily results, Tower and Endless progress, scrap, unlocked items, ranks, achievements and gameplay statistics in the iPhone keychain. This helps restore progress after a reinstall on the same phone, although recovery isn’t guaranteed. This saved progress does not include your age answer, name, consent choices or challenge links. Backups, links you sent and records held by Apple or Google may also remain.</p>
 <p>If you allow reminders, your phone schedules them locally. A friend's game name may appear on your lock screen. You can turn reminders off in your iPhone notification settings.</p>
 
 <h2>What your friends get</h2>
 <p>If you share your record, the picture includes your character and game statistics. You choose where to send it.</p>
-<p>A challenge travels inside the link you send. The link holds both players’ chosen names when available, your outfit and rank, the course, your tries at it, your score against that friend and how many days the two of you have kept it going. There's also a random number in it, so the game can tell your phone from theirs.</p>
-<p>If you send somebody an Endless climb, that link holds your name, outfit and rank, which climb it was, how far you got, how many goes it took and when you tapped.</p>
+<p>A challenge includes both players’ chosen names when available, your outfit and rank, the course, your tries at it, your score against that friend and how many days the two of you have kept it going. There's also a random number in it, so the game can tell your phone from theirs.</p>
+<p>From build 34, if you share an Endless score, the picture shows your character, floors, obstacles cleared and personal best. It contains no player ID or replay. Older Endless challenge links may include your nickname, outfit, rank, course, score, attempts and tap timings.</p>
 <p>The link goes through whichever app you send it with. Anybody who has it can open it, so use a nickname and only send links to people you trust.</p>
 <p>If you visit the challenge page or this policy in a browser, GitHub Pages hosts the site and receives ordinary web requests, including your IP address. The challenge page reads the challenge in your browser. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 <p>If you paste a link in, the game only reads what you've copied once you press Paste.</p>
+
+<h2>Online battles</h2>
+<p>From build 35, creating a new online invite or choosing Play on one creates a guest account with Supabase. The game saves the sign-in details in your iPhone keychain. Our battle service in London stores the guest identifier, random player number, optional nickname and challenge information above so we can deliver invitations, record rivalries and send turns. Supabase receives network information such as your IP address when you connect. Solo play does not create a battle account.</p>
+<p>An online invitation link contains a code. Anyone with it can join a separate battle with you for seven days after you create or renew it. After they choose Play, you can send each other challenges in Rivals. Older links and offline sharing can carry the challenge itself.</p>
+<p>Each new turn replaces the previous one. We stop returning turns after 60 days of inactivity. We clear expired invitations and inactive battles in batches as the service is used. Press and hold a rival’s score to block in-game challenges and remove shared battles from the server. Guest records, rival connections and blocks can remain after you delete the app. Contact us below to request deletion. Other players may still have local copies of your challenges.</p>
+
+<h2>Earlier Game Center battles</h2>
+<p>In build 34, you can choose to connect in Rivals or invite a player through Game Center. Apple stores the challenge data described above and delivers it to the other player. Game Center may show your display name and notify you about invitations and turns. The game keeps Game Center player and match identifiers on your phone to send replies to the right rival. Those identifiers stay out of shared links. To disconnect a rival locally, press and hold their battle score in Rivals. You can also keep playing by link.</p>
 
 <h2>The friends board</h2>
 <p>This is off unless you turn it on. It uses Apple's Game Center, which gets the number of days you've finished first, your tries at the last few daily challenges, how far up the Tower you are and your best at Endless. Friends who play can see them, and other players might be able to as well, depending on your Game Center settings. Apple explains how it looks after this in <a href="https://www.apple.com/uk/legal/privacy/data/en/game-center/">Game Center &amp; Privacy</a>.</p>
@@ -70,7 +78,7 @@ main { padding-bottom: 60px; }
 <p>To report an inappropriate ad, choose <strong>Report an ad</strong> in Settings. The game keeps details of the last ad in memory while it’s running. It prepares an email with the ad type, time and, if available, Google’s reference for the ad. You can review it and decide whether to send it.</p>
 
 <h2>Paying to remove ads</h2>
-<p>Apple handles payments. The game checks your purchase status with Apple to remove automatic full-screen ads. You can still choose to watch rewarded videos. We don't receive your card details. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> for details.</p>
+<p>Apple handles payments. The game checks purchases with Apple to remove automatic full-screen ads or add scrap. You can still choose to watch rewarded videos. For scrap packs, the game saves the transaction identifier and amount of scrap on your phone, including in the keychain, to avoid crediting a purchase twice. We don't receive your card details. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> for details.</p>
 
 <h2>Crash reports and testing</h2>
 <p>If you share diagnostics with developers, Apple may send us crash reports and device details. If you test through TestFlight, Apple may share feedback, screenshots and, for email invitations, your email address. Please keep personal details out of screenshots.</p>
@@ -84,7 +92,7 @@ main { padding-bottom: 60px; }
 <p>If you think a child has shared personal information with William Cavanagh, please contact us below. We'll investigate and delete information we hold where appropriate. Please don't send identity documents.</p>
 
 <h2>Your rights</h2>
-<p>If you're in the UK or Europe you can ask us for a copy of anything we hold about you, and you can ask us to correct it, delete it, stop using it or pass it on. We'll usually have very little, because the game does not send your scores or battles to William Cavanagh automatically. For what Google holds, use <a href="https://policies.google.com/privacy">Google's own privacy page</a>.</p>
+<p>If you're in the UK or Europe you can ask us for a copy of anything we hold about you, and you can ask us to correct it, delete it, stop using it or pass it on. If you use online battles, this includes the player and battle records described above. For what Google holds, use <a href="https://policies.google.com/privacy">Google's own privacy page</a>.</p>
 <p>If you're unhappy with how we've dealt with something, you can <a href="https://ico.org.uk/make-a-complaint/">complain to the Information Commissioner's Office</a>, or to the regulator where you live.</p>
 
 <h2>Changes</h2>

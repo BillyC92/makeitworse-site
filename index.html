@@ -140,7 +140,7 @@ footer a { color: #34406b; text-underline-offset: 3px }
       <p id="install" hidden>New here? After installing, come back to this page and tap <strong>Open my challenge</strong>.</p>
       <details id="help" hidden>
         <summary>Need help opening your challenge?</summary>
-        <p>If the app didn’t open, copy the challenge and tap <strong>Paste</strong> on the home screen.</p>
+        <p>If the app didn’t open, copy the challenge, open <strong>Rivals</strong> and tap <strong>Paste</strong>.</p>
         <button type="button" id="copy" class="button">Copy challenge</button>
         <p id="status" role="status"></p>
         <textarea hidden readonly id="manual" aria-label="Challenge to copy"></textarea>
@@ -160,7 +160,8 @@ footer a { color: #34406b; text-underline-offset: 3px }
 const byID = id => document.getElementById(id);
 function showChallenge() {
   const payload = location.hash.slice(1);
-  const valid = payload.length <= 8100 && /^c=[A-Za-z0-9_-]{1,8000}(&r=[0-9]+-[0-9]+)?(&g=[0-9]+-[0-9]+)?$/.test(payload);
+  const invite = /^i=[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(payload);
+  const valid = invite || payload.length <= 8100 && /^c=[A-Za-z0-9_-]{1,8000}(&r=[0-9]+-[0-9]+)?(&g=[0-9]+-[0-9]+)?$/.test(payload);
   byID('play').hidden = byID('help').hidden = byID('install').hidden = !valid;
   byID('store').classList.toggle('primary', !valid);
   byID('help').open = false;
@@ -172,20 +173,20 @@ function showChallenge() {
     byID('intro').textContent = payload ? 'This challenge link looks incomplete. Ask your friend to send it again.' : 'Beat the course. Add a trap. Send it back to a mate.';
     return;
   }
-  const link = 'makeitworse://go?' + payload;
+  const link = (invite ? 'makeitworse://invite?' : 'makeitworse://go?') + payload;
   byID('intro').textContent = 'Your mate’s set you a challenge. Think you can beat it?';
   byID('play').href = link;
   byID('copy').onclick = async () => {
     try {
       await navigator.clipboard.writeText(link);
-      byID('status').textContent = 'Copied. Open Make It Worse and tap Paste.';
+      byID('status').textContent = 'Copied. Open Rivals in Make It Worse and tap Paste.';
     } catch {
       const field = byID('manual');
       field.value = link;
       field.hidden = false;
       field.focus();
       field.select();
-      byID('status').textContent = 'Copy the selected link, then tap Paste in the game.';
+      byID('status').textContent = 'Copy the selected link, then tap Paste in Rivals.';
     }
   };
 }
