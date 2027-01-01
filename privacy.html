@@ -5,27 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Make It Worse: privacy policy</title>
 <link rel="icon" href="/icon.png">
-<style>
-:root { --ink: #1a2036; --red: #d9432f; --slab: #34406b; }
-* { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: #dbe6ff; font: 18px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
-header { background: var(--slab); border-bottom: 8px solid var(--ink); color: #fff; }
-header div, main { max-width: 700px; margin: 0 auto; padding: 24px 20px; }
-header div { display: flex; align-items: center; gap: 18px; }
-header img { width: 72px; height: 72px; border: 4px solid var(--ink); border-radius: 16px; flex: none; }
-h1 { font: 900 30px/1.15 "Gill Sans Ultra Bold", "Gill Sans", "Arial Black", sans-serif; margin: 0; }
-h2 { font: 900 22px/1.25 "Gill Sans Ultra Bold", "Gill Sans", "Arial Black", sans-serif; margin: 38px 0 6px; }
-p { margin: 0 0 14px; }
-ul { margin: 0 0 14px; padding-left: 22px; }
-li { margin-bottom: 5px; }
-a { color: #a32a1a; }
-a { overflow-wrap: anywhere; }
-main { padding-bottom: 60px; }
-</style>
+<meta name="theme-color" content="#1c2841">
+<link rel="stylesheet" href="/tunnel.css?v=43">
 </head>
 <body>
-<header><div><img src="/icon.png" alt=""><h1>Make It Worse: privacy policy</h1></div></header>
-<main>
+<div class="shaft policy">
+<aside>
+  <div class="panel">
+    <a class="scene" href="/play/"><img src="/play/challenge.png?v=43" width="1080" height="568" alt="Make It Worse home"></a>
+    <nav aria-label="Policy shortcuts">
+      <a href="#battles">Online battles</a>
+      <a href="#ads">Ads and your choices</a>
+      <a href="#children">Children and teenagers</a>
+      <a href="#rights">Your rights</a>
+      <a href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</aside>
+<main class="panel">
+<article>
+<h1>Privacy policy</h1>
 <p>Make It Worse is an iPhone game made by William Cavanagh. You can play without entering an email or password. Online battles use Supabase to deliver turns. Ads come from Google.</p>
 <p>Last updated 31 December 2026</p>
 <p>This policy covers version 1.0 from build 24 onwards. On TestFlight the game uses test ads. Build 23 only requests non-personalised ads for players aged 16 and over. Some earlier test builds may contact Google for consent and test ads before asking your age.</p>
@@ -43,7 +42,7 @@ main { padding-bottom: 60px; }
 <p>If you visit the challenge page or this policy in a browser, GitHub Pages hosts the site and receives ordinary web requests, including your IP address. The challenge page reads the challenge in your browser. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 <p>If you paste a link in, the game only reads what you've copied once you press Paste.</p>
 
-<h2>Online battles</h2>
+<h2 id="battles">Online battles</h2>
 <p>From build 35, creating a new online invite or choosing Play on one creates a guest account with Supabase. The game saves the sign-in details in your iPhone keychain. Our battle service in London stores the guest identifier, random player number, optional nickname and challenge information above so we can deliver invitations, record rivalries and send turns. Supabase receives network information such as your IP address when you connect. Solo play does not create a battle account.</p>
 <p>An online invitation link contains a code. Anyone with it can join a separate battle with you for seven days after you create or renew it. After they choose Play, you can send each other challenges in Rivals. Older links and offline sharing can carry the challenge itself.</p>
 <p>From build 37 the game also saves a reference to your guest account in the keychain. If it survives a reinstall on the same iPhone, the game can restore your nickname, rivals, scores and active turns. The service stores character colours, scores and whether you opened a turn. Your rival can see when you’ve opened their challenge. This doesn’t show whether you’re online.</p>
@@ -62,7 +61,7 @@ main { padding-bottom: 60px; }
 <p>Choose your age group or skip the question. The game saves your answer on your phone. The groups are under 13, 13–15, 16–17 and 18 or over. We don’t ask for a birthday or save your exact age. If you’re under 18, the game asks again after a year. If your old answer was “16 and over”, we’ll ask again because that group included teenagers and adults.</p>
 <p>If you’re under 16 or skip the question, you can play the full game without ads. The game won’t contact Google for ads or consent, ask for tracking permission or offer videos. If you skipped, you can answer later in Settings.</p>
 
-<h2>Ads and your choices</h2>
+<h2 id="ads">Ads and your choices</h2>
 <p>For players aged 16 and over, the game uses Google AdMob with a PG limit on ad content. After you choose an eligible age group and on later launches, Google checks which privacy choices apply. Google can receive your internet address and device information during this check. The game sets ad protections based on your answer without sending Google your birthday or exact age.</p>
 <p><strong>16–17</strong> — The game applies Google’s teen protections, disables personalised ads and never asks to track you.</p>
 <p><strong>18 or over</strong> — If your advertising choices allow it, the game may ask for permission to track you. Only if you allow tracking and any required consent is in place can Google and its advertising partners use your advertising identifier to link activity in Make It Worse with activity on other companies’ apps and websites to personalise and measure ads.</p>
@@ -91,19 +90,22 @@ main { padding-bottom: 60px; }
 <p>Where consent is required for advertising or storing information on your device, we rely on your permission. You can withdraw it using the ad choices described above. Google's form explains the purposes and legal grounds used by participating partners.</p>
 <p>If you email us, your email address and message go to William Cavanagh. Our legitimate interests in helping players and fixing the game are why we use support messages, test feedback and crash reports. We keep our copies only as long as needed to resolve the issue, then delete them.</p>
 
-<h2>Children and teenagers</h2>
+<h2 id="children">Children and teenagers</h2>
 <p>Players under 16 can play without ads. If you’re unsure about sharing a challenge or choosing a name, ask a parent or carer first. Use a nickname and only share challenges with people you know.</p>
 <p>If you think a child has shared personal information with William Cavanagh, please contact us below. We'll investigate and delete information we hold where appropriate. Please don't send identity documents.</p>
 
-<h2>Your rights</h2>
+<h2 id="rights">Your rights</h2>
 <p>If you're in the UK or Europe you can ask us for a copy of anything we hold about you, and you can ask us to correct it, delete it, stop using it or pass it on. If you use online battles, this includes the player and battle records described above. For what Google holds, use <a href="https://policies.google.com/privacy">Google's own privacy page</a>.</p>
 <p>If you're unhappy with how we've dealt with something, you can <a href="https://ico.org.uk/make-a-complaint/">complain to the Information Commissioner's Office</a>, or to the regulator where you live.</p>
 
 <h2>Changes</h2>
 <p>If the game starts doing something different with your information, we'll change this page and the date at the top.</p>
 
-<h2>Get in touch</h2>
+<h2 id="contact">Get in touch</h2>
 <p>Email <a href="mailto:billy@treblyn.co.uk">billy@treblyn.co.uk</a> about privacy, or anything else to do with the game.</p>
+</article>
 </main>
+</div>
+<footer><a href="/play/">Back to Make It Worse</a></footer>
 </body>
 </html>

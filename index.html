@@ -4,136 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#dbe6ff">
+<meta name="theme-color" content="#1c2841">
 <meta name="description" content="Beat the course, add a trap and send it back. A one-tap iPhone game by Treblyn.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Make It Worse">
-<meta property="og:title" content="Can you beat my climb?">
+<meta property="og:title" content="Can you beat me?">
 <meta property="og:description" content="Dodge the traps. Beat your mate. Send it back.">
-<meta property="og:image" content="https://makeitworse.co.uk/play/challenge.png">
+<meta property="og:image" content="https://makeitworse.co.uk/play/challenge.png?v=43">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="568">
-<meta property="og:image:alt" content="Make It Worse. Two rivals dodge spinning saws. Can you beat me?">
+<meta property="og:image:alt" content="Make It Worse. One rival sends a spinning saw at the other. Can you beat me?">
 <meta name="twitter:card" content="summary_large_image">
 <title>Make It Worse</title>
 <link rel="icon" href="/icon.png">
-<style>
-:root {
-  --ink: #1b2138;
-  --yellow: #ffc72e;
-  --red: #f0604f;
-  --paper: #dbe6ff;
-  --heavy: "Gill Sans Ultra Bold", "Arial Black", sans-serif;
-}
-* { box-sizing: border-box }
-[hidden] { display: none !important }
-body {
-  margin: 0;
-  min-height: 100svh;
-  color: var(--ink);
-  font: 18px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: repeating-linear-gradient(90deg, #dce8ff 0 86px, #d4e2fd 86px 90px, #e6efff 90px 93px);
-  display: flex;
-  flex-direction: column;
-}
-main {
-  width: min(1120px, 90%);
-  margin: auto;
-  padding: 48px 0 36px;
-  display: grid;
-  grid-template-columns: 44% 54%;
-  gap: 2%;
-  align-items: center;
-}
-.copy { position: relative; z-index: 2 }
-h1 {
-  font: 900 clamp(60px, 7.8vw, 108px)/.94 var(--heavy);
-  letter-spacing: -.055em;
-  text-transform: uppercase;
-  margin: 0 0 30px;
-  transform: rotate(-5deg);
-  transform-origin: left center;
-  color: white;
-  -webkit-text-stroke: .095em var(--ink);
-  paint-order: stroke fill;
-  filter: drop-shadow(0 .07em 0 var(--ink));
-}
-h1 span { display: block }
-h1 span:last-child { color: var(--yellow); font-size: 1.18em }
-#intro { font-weight: 750; font-size: clamp(19px, 1.75vw, 24px); line-height: 1.35; max-width: 19em; margin: 0 0 26px; text-wrap: balance }
-.actions { max-width: 390px }
-.button {
-  display: flex; align-items: center; justify-content: center; gap: 10px;
-  width: 100%; padding: 16px 14px;
-  border: 4px solid var(--ink); border-radius: 12px;
-  box-shadow: 0 6px var(--ink); color: var(--ink);
-  background: white; text-decoration: none; text-align: center;
-  font: 900 18px/1.25 var(--heavy); cursor: pointer;
-  transition: transform .15s, box-shadow .15s;
-}
-.primary { background: var(--red); color: white; text-shadow: 0 2px #a8362a }
-.button:hover { transform: translateY(-2px); box-shadow: 0 8px var(--ink) }
-.button:active { transform: translateY(4px); box-shadow: 0 2px var(--ink) }
-.button + .button { margin-top: 18px }
-#install { margin: 18px 0 0; text-align: center; font-size: 16px; line-height: 1.4; font-weight: 650; text-wrap: balance }
-.arrow { font: bold 24px/1 system-ui }
-details { margin-top: 24px; font-size: 16px }
-summary { font-weight: 750; cursor: pointer; width: fit-content; padding: 5px 0 }
-details p { margin: 8px 0 16px }
-details .button { font-size: 15px; padding: 12px }
-#status { font-weight: bold; margin: 16px 0 0 }
-textarea { width: 100%; font: 14px monospace }
-.art { position: relative; width: 100%; aspect-ratio: 1.12; isolation: isolate }
-.art img { position: absolute; width: 100%; height: auto; user-select: none }
-.burst {
-  position: absolute; inset: 2% 3% 5%; background: #fff7e4;
-  clip-path: polygon(0 55%, 14% 49%, 2% 26%, 25% 32%, 19% 5%, 42% 20%, 48% 0, 59% 19%, 81% 1%, 78% 24%, 100% 16%, 90% 41%, 100% 51%, 88% 60%, 97% 81%, 76% 75%, 72% 99%, 55% 86%, 39% 100%, 34% 80%, 9% 91%, 17% 68%);
-  z-index: -1;
-}
-.art .runner { width: 55%; left: -1%; top: 32%; transform: rotate(-9deg); filter: drop-shadow(0 9px 0 #1b213826) }
-.art .saw { width: 55%; right: 1%; top: -5%; transform: rotate(8deg); filter: drop-shadow(0 10px 0 #1b213826) }
-.art .spikes { width: 83%; left: 10%; bottom: -1%; transform: rotate(-5deg); filter: drop-shadow(0 7px 0 #1b213826) }
-.shout {
-  background: white; border: 4px solid var(--ink); border-radius: 50% 46% 50% 43%;
-  position: absolute; right: 0; bottom: 22%; width: 36%; padding: 4% 2%;
-  transform: rotate(8deg); text-align: center; font: 900 clamp(18px, 2.45vw, 33px)/1.05 var(--heavy);
-  box-shadow: 0 5px var(--ink);
-}
-.shout::before { content: ""; position: absolute; top: -17px; left: 27%; width: 25px; height: 25px; background: white; border-left: 4px solid var(--ink); border-top: 4px solid var(--ink); transform: rotate(34deg) skew(-10deg,-10deg) }
-.motion { position: absolute; top: 19%; left: 10%; width: 16%; height: 2%; background: var(--ink); transform: rotate(-24deg); border-radius: 20px; box-shadow: 16px 22px 0 var(--ink), 36px -22px 0 var(--ink) }
-footer { display: flex; justify-content: center; gap: 22px; padding: 12px 16px 24px; font-size: 14px; font-weight: 600 }
-footer a { color: #34406b; text-underline-offset: 3px }
-:focus-visible { outline: 4px solid #3264cd; outline-offset: 6px }
-@media (max-width: 760px) {
-  main { display: flex; width: min(88%, 430px); flex-direction: column; padding: 30px 0 20px; text-align: center; gap: 0 }
-  .copy { display: contents }
-  h1 { font-size: clamp(49px, 14vw, 72px); margin: 0; transform-origin: center; order: 0 }
-  .art { order: 1; width: min(94%, 360px); margin: 12px auto 14px; aspect-ratio: 1.35 }
-  .art .runner { top: 23%; width: 50%; left: 1% }
-  .art .saw { top: -7%; width: 48%; right: 4% }
-  .art .spikes { width: 77%; left: 12%; bottom: -4% }
-  .shout { font-size: clamp(14px, 4vw, 21px); bottom: 22%; width: 37%; border-width: 3px; box-shadow: 0 4px var(--ink) }
-  .shout::before { width: 16px; height: 16px; top: -10px; border-width: 3px }
-  .motion { height: 2.5%; box-shadow: 10px 13px 0 var(--ink), 20px -13px 0 var(--ink) }
-  #intro { order: 2; font-size: 19px; margin: 10px auto 20px }
-  .actions { order: 3; width: 100%; text-align: left }
-  .button { font-size: 17px; padding: 14px 10px }
-  summary { margin: auto }
-  details { margin-top: 18px; font-size: 15px }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .art .runner, .art .saw { transition: transform .25s cubic-bezier(.2,.9,.3,1.4) }
-  main:has(.primary:is(:hover, :focus-visible)) .runner { transform: translateY(-4%) rotate(-14deg) }
-  main:has(.primary:is(:hover, :focus-visible)) .saw { transform: rotate(18deg) }
-}
-@media (prefers-reduced-motion: reduce) { .button { transition: none } }
-</style>
+<link rel="stylesheet" href="/tunnel.css?v=43">
 </head>
 <body>
-<main>
+<div class="shaft landing">
+<main class="panel">
+  <div class="scene"><img src="/play/challenge.png?v=43" width="1080" height="568" alt="Make It Worse"></div>
   <div class="copy">
-    <h1>Make it <span>Worse</span></h1>
-    <p id="intro">Beat the course. Add a trap. Send it back to a mate.</p>
+    <h1 id="heading">Challenge a friend</h1>
+    <p id="intro">Beat the course, add a trap and send it back. First to run out of tries loses.</p>
     <div class="actions">
       <a hidden id="play" class="button primary">Open my challenge <span class="arrow" aria-hidden="true">→</span></a>
       <a id="store" class="button primary" href="https://apps.apple.com/app/id6852739077">Get it on the App Store <span class="arrow" aria-hidden="true">↗</span></a>
@@ -147,15 +39,9 @@ footer a { color: #34406b; text-underline-offset: 3px }
       </details>
     </div>
   </div>
-  <div class="art" aria-hidden="true">
-    <div class="burst"></div><div class="motion"></div>
-    <img class="runner" src="/play/runner.png" alt="">
-    <img class="saw" src="/play/saw.png" alt="">
-    <img class="spikes" src="/play/spikes.png" alt="">
-    <div class="shout">Bet you<br>can’t!</div>
-  </div>
 </main>
 <footer><a href="/privacy/">Privacy policy</a><a href="mailto:billy@treblyn.co.uk">Contact Treblyn</a></footer>
+</div>
 <script>
 const byID = id => document.getElementById(id);
 function showChallenge() {
@@ -168,13 +54,15 @@ function showChallenge() {
   byID('status').textContent = '';
   byID('manual').hidden = true;
   byID('manual').value = '';
+  byID('copy').onclick = null;
+  byID('heading').textContent = valid ? 'Can you beat me?' : payload ? 'Incomplete challenge' : 'Challenge a friend';
   if (!valid) {
     byID('play').removeAttribute('href');
-    byID('intro').textContent = payload ? 'This challenge link looks incomplete. Ask your friend to send it again.' : 'Beat the course. Add a trap. Send it back to a mate.';
+    byID('intro').textContent = payload ? 'This challenge link looks incomplete. Ask your friend to send it again.' : 'Beat the course, add a trap and send it back. First to run out of tries loses.';
     return;
   }
   const link = (invite ? 'makeitworse://invite?' : 'makeitworse://go?') + payload;
-  byID('intro').textContent = 'Your mate’s set you a challenge. Think you can beat it?';
+  byID('intro').textContent = 'Beat your mate’s course, add a trap and prove you can still beat it. Then send it back.';
   byID('play').href = link;
   byID('copy').onclick = async () => {
     try {
